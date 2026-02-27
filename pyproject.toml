@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shift-scheduler"
+version = "0.1.0"
+description = "Automated shift scheduling for hospital cardiology department"
+requires-python = ">=3.10"
+dependencies = [
+    "dspy>=2.5",
+    "ortools>=9.9",
+    "openpyxl>=3.1",
+    "pyyaml>=6.0",
+    "click>=8.1",
+]
+
+[project.scripts]
+shift-scheduler = "shift_scheduler.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["shift_scheduler*"]

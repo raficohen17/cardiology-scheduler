@@ -7,3 +7,5 @@ build/
 venv/
 *.xlsx
 .DS_Store
+shift_scheduler/.env
+.env

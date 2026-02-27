@@ -1,0 +1,84 @@
+staff:
+  # 1-4: Catheterization + half_oncall
+  - id: kafri
+    name: "כפרי"
+    eligible_roles: [catheterization, half_oncall]
+  - id: rosenstein
+    name: "רוזנשטיין"
+    eligible_roles: [catheterization, half_oncall]
+  - id: weinstein
+    name: "וויינשטיין"
+    eligible_roles: [catheterization]
+  - id: kalishian
+    name: "קלישיאן"
+    eligible_roles: [catheterization]
+
+  # 5-8: ICCU + interim_visit
+  - id: yuval
+    name: "יובל"
+    eligible_roles: [iccu, interim_visit]
+  - id: barza
+    name: "ברזה"
+    eligible_roles: [iccu, interim_visit]
+  - id: shalu
+    name: "שלו"
+    eligible_roles: [iccu]
+  - id: haim
+    name: "חיים"
+    eligible_roles: [iccu]
+
+  # 9-12: Ward + interim_standby
+  - id: osvaldo
+    name: "אוסבלדו"
+    eligible_roles: [ward, interim_standby]
+  - id: orlov
+    name: "אורלוב"
+    eligible_roles: [ward, interim_standby]
+  - id: hilmi
+    name: "חילמי"
+    eligible_roles: [ward]
+  - id: sergio
+    name: "סרחיו"
+    eligible_roles: [ward]
+
+  # 13-16: On-call I
+  - id: artium
+    name: "ארטיום"
+    eligible_roles: [oncall_i, half_oncall]
+  - id: shmia
+    name: "שמיע"
+    eligible_roles: [oncall_i]
+  - id: khaled
+    name: "חאלד"
+    eligible_roles: [oncall_i]
+  - id: shabtai
+    name: "שבתאי"
+    eligible_roles: [oncall_i]
+
+  # 17-20: On-call II + interim
+  - id: roman
+    name: "רומן"
+    eligible_roles: [oncall_ii, interim_visit]
+  - id: rivak
+    name: "ריבק"
+    eligible_roles: [oncall_ii, interim_standby]
+  - id: raed
+    name: "ראיד"
+    eligible_roles: [oncall_ii]
+  - id: elisa
+    name: "אליסה"
+    eligible_roles: [oncall_ii]
+
+  # 21-24: Half on-call
+  - id: amir
+    name: "אמיר"
+    eligible_roles: [half_oncall]
+  - id: horowitz
+    name: "הורוביץ"
+    eligible_roles: [half_oncall]
+  - id: hotba
+    name: "חוטבא"
+    eligible_roles: [half_oncall]
+  - id: zeldetz
+    name: "זלדץ"
+    eligible_roles: [half_oncall]

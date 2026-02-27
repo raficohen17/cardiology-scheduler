@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>לוח תורנויות מרץ 2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Tahoma, sans-serif; background: #f5f5f5; padding: 20px; direction: rtl; }
+  h1 { text-align: center; color: #1a237e; margin-bottom: 5px; font-size: 28px; }
+  h2 { text-align: center; color: #666; margin-bottom: 20px; font-size: 16px; font-weight: normal; }
+  .week-block { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); margin-bottom: 20px; overflow: hidden; }
+  .week-header { background: #1a237e; color: white; padding: 10px 16px; font-size: 14px; font-weight: bold; }
+  table { width: 100%; border-collapse: collapse; }
+  th { background: #283593; color: white; padding: 8px 4px; font-size: 13px; text-align: center; min-width: 90px; }
+  th.role-col { min-width: 100px; background: #1a237e; text-align: right; padding-right: 12px; }
+  td { padding: 6px 4px; text-align: center; font-size: 12px; border-bottom: 1px solid #e0e0e0; }
+  td.role-label { text-align: right; padding-right: 12px; font-weight: 600; font-size: 13px; white-space: nowrap; }
+  td.weekend { background: #fff8e1 !important; }
+  .stats { background: white; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); padding: 20px; margin-top: 20px; }
+  .stats h3 { color: #1a237e; margin-bottom: 12px; font-size: 18px; }
+  .stats table { width: 100%; }
+  .stats th { background: #283593; padding: 10px 8px; font-size: 13px; }
+  .stats td { padding: 8px; text-align: center; font-size: 13px; }
+  .stats td:first-child { text-align: right; font-weight: 600; }
+  .stats tr:nth-child(even) { background: #f5f5f5; }
+  .bar { display: inline-block; height: 16px; border-radius: 3px; vertical-align: middle; }
+  .legend { display: flex; flex-wrap: wrap; gap: 10px; margin: 15px 0; justify-content: center; }
+  .legend-item { display: flex; align-items: center; gap: 4px; font-size: 12px; }
+  .legend-color { width: 16px; height: 16px; border-radius: 3px; border: 1px solid #ccc; }
+  .solve-info { text-align: center; color: #888; font-size: 12px; margin-top: 10px; }
+  .fairness-badge { text-align: center; margin: 10px 0; }
+  .fairness-badge span { background: #4caf50; color: white; padding: 6px 16px; border-radius: 20px; font-size: 14px; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>לוח תורנויות — מחלקת קרדיולוגיה</h1>
+<h2>מרץ 2026 | טיוטה אוטומטית</h2>
+<div class="fairness-badge"><span>הוגנות: 7-13 משמרות עומס לרופא (ללא כוננות ביניים)</span></div>
+<div class="legend">
+<div class="legend-item"><div class="legend-color" style="background:#E3F2FD"></div>צנתורים</div>
+<div class="legend-item"><div class="legend-color" style="background:#F3E5F5"></div>מערך</div>
+<div class="legend-item"><div class="legend-color" style="background:#FFEBEE"></div>ICCU</div>
+<div class="legend-item"><div class="legend-color" style="background:#E8F5E9"></div>תורן I</div>
+<div class="legend-item"><div class="legend-color" style="background:#FFF3E0"></div>חצי תורן</div>
+<div class="legend-item"><div class="legend-color" style="background:#E0F7FA"></div>תורן II</div>
+<div class="legend-item"><div class="legend-color" style="background:#FBE9E7"></div>ביקור ביניים</div>
+<div class="legend-item"><div class="legend-color" style="background:#EDE7F6"></div>כונן ביניים</div>
+</div>
+<div class="week-block">
+<div class="week-header">שבוע 1: 1/3 - 7/3</div>
+<table>
+<tr><th class="role-col">תפקיד</th>
+<th>יום א<br>1/3</th>
+<th>יום ב<br>2/3</th>
+<th>יום ג<br>3/3</th>
+<th>יום ד<br>4/3</th>
+<th>יום ה<br>5/3</th>
+<th class="weekend">יום ו<br>6/3</th>
+<th class="weekend">יום ש<br>7/3</th>
+</tr>
+<tr>
+<td class="role-label" style="background:#E3F2FD">צנתורים</td>
+<td style="background:#E3F2FD80">רוזנשטיין</td>
+<td style="background:#E3F2FD80">קלישיאן</td>
+<td style="background:#E3F2FD80">כפרי</td>
+<td style="background:#E3F2FD80">קלישיאן</td>
+<td style="background:#E3F2FD80">וויינשטיין</td>
+<td class="weekend" style="background:#E3F2FD80">רוזנשטיין</td>
+<td class="weekend" style="background:#E3F2FD80">וויינשטיין</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#F3E5F5">מערך</td>
+<td style="background:#F3E5F580">אורלוב</td>
+<td style="background:#F3E5F580">אוסבלדו</td>
+<td style="background:#F3E5F580">חילמי</td>
+<td style="background:#F3E5F580">חילמי</td>
+<td style="background:#F3E5F580">חילמי</td>
+<td class="weekend" style="background:#F3E5F580">חילמי</td>
+<td class="weekend" style="background:#F3E5F580">סרחיו</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFEBEE">ICCU</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td class="weekend" style="background:#FFEBEE80">שלו</td>
+<td class="weekend" style="background:#FFEBEE80">חיים</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E8F5E9">תורן I</td>
+<td style="background:#E8F5E980">ארטיום</td>
+<td style="background:#E8F5E980">שבתאי</td>
+<td style="background:#E8F5E980">חאלד</td>
+<td style="background:#E8F5E980">ארטיום</td>
+<td style="background:#E8F5E980">חאלד</td>
+<td class="weekend" style="background:#E8F5E980">שמיע</td>
+<td class="weekend" style="background:#E8F5E980">חאלד</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFF3E0">חצי תורן</td>
+<td style="background:#FFF3E080">זלדץ</td>
+<td style="background:#FFF3E080">אמיר</td>
+<td style="background:#FFF3E080">הורוביץ</td>
+<td style="background:#FFF3E080">חוטבא</td>
+<td style="background:#FFF3E080">הורוביץ</td>
+<td class="weekend" style="background:#FFF3E080">אמיר</td>
+<td class="weekend" style="background:#FFF3E080">חוטבא</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E0F7FA">תורן II</td>
+<td style="background:#E0F7FA80">ריבק</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td style="background:#E0F7FA80">ריבק</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td style="background:#E0F7FA80">ראיד</td>
+<td class="weekend" style="background:#E0F7FA80">אליסה</td>
+<td class="weekend" style="background:#E0F7FA80">רומן</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FBE9E7">ביקור ביניים</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td style="background:#FBE9E780">יובל</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td style="background:#FBE9E780">יובל</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td class="weekend" style="background:#FBE9E780">יובל</td>
+<td class="weekend" style="background:#FBE9E780">ברזה</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#EDE7F6">כונן ביניים</td>
+<td style="background:#EDE7F680">אוסבלדו</td>
+<td style="background:#EDE7F680">ריבק</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td class="weekend" style="background:#EDE7F680">אורלוב</td>
+<td class="weekend" style="background:#EDE7F680">אורלוב</td>
+</tr>
+</table>
+</div>
+<div class="week-block">
+<div class="week-header">שבוע 2: 8/3 - 14/3</div>
+<table>
+<tr><th class="role-col">תפקיד</th>
+<th>יום א<br>8/3</th>
+<th>יום ב<br>9/3</th>
+<th>יום ג<br>10/3</th>
+<th>יום ד<br>11/3</th>
+<th>יום ה<br>12/3</th>
+<th class="weekend">יום ו<br>13/3</th>
+<th class="weekend">יום ש<br>14/3</th>
+</tr>
+<tr>
+<td class="role-label" style="background:#E3F2FD">צנתורים</td>
+<td style="background:#E3F2FD80">קלישיאן</td>
+<td style="background:#E3F2FD80">וויינשטיין</td>
+<td style="background:#E3F2FD80">קלישיאן</td>
+<td style="background:#E3F2FD80">כפרי</td>
+<td style="background:#E3F2FD80">קלישיאן</td>
+<td class="weekend" style="background:#E3F2FD80">כפרי</td>
+<td class="weekend" style="background:#E3F2FD80">קלישיאן</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#F3E5F5">מערך</td>
+<td style="background:#F3E5F580">אוסבלדו</td>
+<td style="background:#F3E5F580">סרחיו</td>
+<td style="background:#F3E5F580">אורלוב</td>
+<td style="background:#F3E5F580">חילמי</td>
+<td style="background:#F3E5F580">סרחיו</td>
+<td class="weekend" style="background:#F3E5F580">אורלוב</td>
+<td class="weekend" style="background:#F3E5F580">אוסבלדו</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFEBEE">ICCU</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td class="weekend" style="background:#FFEBEE80">חיים</td>
+<td class="weekend" style="background:#FFEBEE80">שלו</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E8F5E9">תורן I</td>
+<td style="background:#E8F5E980">שמיע</td>
+<td style="background:#E8F5E980">ארטיום</td>
+<td style="background:#E8F5E980">חאלד</td>
+<td style="background:#E8F5E980">שבתאי</td>
+<td style="background:#E8F5E980">חאלד</td>
+<td class="weekend" style="background:#E8F5E980">ארטיום</td>
+<td class="weekend" style="background:#E8F5E980">שבתאי</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFF3E0">חצי תורן</td>
+<td style="background:#FFF3E080">הורוביץ</td>
+<td style="background:#FFF3E080">זלדץ</td>
+<td style="background:#FFF3E080">חוטבא</td>
+<td style="background:#FFF3E080">הורוביץ</td>
+<td style="background:#FFF3E080">חוטבא</td>
+<td class="weekend" style="background:#FFF3E080">זלדץ</td>
+<td class="weekend" style="background:#FFF3E080">רוזנשטיין</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E0F7FA">תורן II</td>
+<td style="background:#E0F7FA80">רומן</td>
+<td style="background:#E0F7FA80">ראיד</td>
+<td style="background:#E0F7FA80">ריבק</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td style="background:#E0F7FA80">ריבק</td>
+<td class="weekend" style="background:#E0F7FA80">ריבק</td>
+<td class="weekend" style="background:#E0F7FA80">רומן</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FBE9E7">ביקור ביניים</td>
+<td style="background:#FBE9E780">יובל</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td style="background:#FBE9E780">יובל</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td style="background:#FBE9E780">רומן</td>
+<td class="weekend" style="background:#FBE9E780">יובל</td>
+<td class="weekend" style="background:#FBE9E780">ברזה</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#EDE7F6">כונן ביניים</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td style="background:#EDE7F680">ריבק</td>
+<td style="background:#EDE7F680">אוסבלדו</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td style="background:#EDE7F680">אוסבלדו</td>
+<td class="weekend" style="background:#EDE7F680">אוסבלדו</td>
+<td class="weekend" style="background:#EDE7F680">ריבק</td>
+</tr>
+</table>
+</div>
+<div class="week-block">
+<div class="week-header">שבוע 3: 15/3 - 21/3</div>
+<table>
+<tr><th class="role-col">תפקיד</th>
+<th>יום א<br>15/3</th>
+<th>יום ב<br>16/3</th>
+<th>יום ג<br>17/3</th>
+<th>יום ד<br>18/3</th>
+<th>יום ה<br>19/3</th>
+<th class="weekend">יום ו<br>20/3</th>
+<th class="weekend">יום ש<br>21/3</th>
+</tr>
+<tr>
+<td class="role-label" style="background:#E3F2FD">צנתורים</td>
+<td style="background:#E3F2FD80">וויינשטיין</td>
+<td style="background:#E3F2FD80">רוזנשטיין</td>
+<td style="background:#E3F2FD80">קלישיאן</td>
+<td style="background:#E3F2FD80">כפרי</td>
+<td style="background:#E3F2FD80">וויינשטיין</td>
+<td class="weekend" style="background:#E3F2FD80">רוזנשטיין</td>
+<td class="weekend" style="background:#E3F2FD80">קלישיאן</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#F3E5F5">מערך</td>
+<td style="background:#F3E5F580">אורלוב</td>
+<td style="background:#F3E5F580">אוסבלדו</td>
+<td style="background:#F3E5F580">אוסבלדו</td>
+<td style="background:#F3E5F580">סרחיו</td>
+<td style="background:#F3E5F580">אוסבלדו</td>
+<td class="weekend" style="background:#F3E5F580">אורלוב</td>
+<td class="weekend" style="background:#F3E5F580">חילמי</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFEBEE">ICCU</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">יובל</td>
+<td style="background:#FFEBEE80">יובל</td>
+<td class="weekend" style="background:#FFEBEE80">יובל</td>
+<td class="weekend" style="background:#FFEBEE80">ברזה</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E8F5E9">תורן I</td>
+<td style="background:#E8F5E980">ארטיום</td>
+<td style="background:#E8F5E980">שבתאי</td>
+<td style="background:#E8F5E980">ארטיום</td>
+<td style="background:#E8F5E980">שבתאי</td>
+<td style="background:#E8F5E980">שבתאי</td>
+<td class="weekend" style="background:#E8F5E980">שמיע</td>
+<td class="weekend" style="background:#E8F5E980">ארטיום</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFF3E0">חצי תורן</td>
+<td style="background:#FFF3E080">אמיר</td>
+<td style="background:#FFF3E080">חוטבא</td>
+<td style="background:#FFF3E080">זלדץ</td>
+<td style="background:#FFF3E080">חוטבא</td>
+<td style="background:#FFF3E080">זלדץ</td>
+<td class="weekend" style="background:#FFF3E080">ארטיום</td>
+<td class="weekend" style="background:#FFF3E080">כפרי</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E0F7FA">תורן II</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td style="background:#E0F7FA80">ראיד</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td style="background:#E0F7FA80">ראיד</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td class="weekend" style="background:#E0F7FA80">ראיד</td>
+<td class="weekend" style="background:#E0F7FA80">ריבק</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FBE9E7">ביקור ביניים</td>
+<td style="background:#FBE9E780">יובל</td>
+<td style="background:#FBE9E780">רומן</td>
+<td style="background:#FBE9E780">יובל</td>
+<td style="background:#FBE9E780">רומן</td>
+<td style="background:#FBE9E780">רומן</td>
+<td class="weekend" style="background:#FBE9E780">ברזה</td>
+<td class="weekend" style="background:#FBE9E780">רומן</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#EDE7F6">כונן ביניים</td>
+<td style="background:#EDE7F680">ריבק</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td style="background:#EDE7F680">ריבק</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td style="background:#EDE7F680">ריבק</td>
+<td class="weekend" style="background:#EDE7F680">ריבק</td>
+<td class="weekend" style="background:#EDE7F680">אוסבלדו</td>
+</tr>
+</table>
+</div>
+<div class="week-block">
+<div class="week-header">שבוע 4: 22/3 - 28/3</div>
+<table>
+<tr><th class="role-col">תפקיד</th>
+<th>יום א<br>22/3</th>
+<th>יום ב<br>23/3</th>
+<th>יום ג<br>24/3</th>
+<th>יום ד<br>25/3</th>
+<th>יום ה<br>26/3</th>
+<th class="weekend">יום ו<br>27/3</th>
+<th class="weekend">יום ש<br>28/3</th>
+</tr>
+<tr>
+<td class="role-label" style="background:#E3F2FD">צנתורים</td>
+<td style="background:#E3F2FD80">וויינשטיין</td>
+<td style="background:#E3F2FD80">כפרי</td>
+<td style="background:#E3F2FD80">רוזנשטיין</td>
+<td style="background:#E3F2FD80">כפרי</td>
+<td style="background:#E3F2FD80">רוזנשטיין</td>
+<td class="weekend" style="background:#E3F2FD80">וויינשטיין</td>
+<td class="weekend" style="background:#E3F2FD80">כפרי</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#F3E5F5">מערך</td>
+<td style="background:#F3E5F580">סרחיו</td>
+<td style="background:#F3E5F580">חילמי</td>
+<td style="background:#F3E5F580">סרחיו</td>
+<td style="background:#F3E5F580">חילמי</td>
+<td style="background:#F3E5F580">אורלוב</td>
+<td class="weekend" style="background:#F3E5F580">סרחיו</td>
+<td class="weekend" style="background:#F3E5F580">אוסבלדו</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFEBEE">ICCU</td>
+<td style="background:#FFEBEE80">ברזה</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td class="weekend" style="background:#FFEBEE80">שלו</td>
+<td class="weekend" style="background:#FFEBEE80">חיים</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E8F5E9">תורן I</td>
+<td style="background:#E8F5E980">שמיע</td>
+<td style="background:#E8F5E980">שבתאי</td>
+<td style="background:#E8F5E980">שמיע</td>
+<td style="background:#E8F5E980">חאלד</td>
+<td style="background:#E8F5E980">שמיע</td>
+<td class="weekend" style="background:#E8F5E980">חאלד</td>
+<td class="weekend" style="background:#E8F5E980">שבתאי</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFF3E0">חצי תורן</td>
+<td style="background:#FFF3E080">חוטבא</td>
+<td style="background:#FFF3E080">הורוביץ</td>
+<td style="background:#FFF3E080">זלדץ</td>
+<td style="background:#FFF3E080">אמיר</td>
+<td style="background:#FFF3E080">הורוביץ</td>
+<td class="weekend" style="background:#FFF3E080">אמיר</td>
+<td class="weekend" style="background:#FFF3E080">הורוביץ</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E0F7FA">תורן II</td>
+<td style="background:#E0F7FA80">ראיד</td>
+<td style="background:#E0F7FA80">ריבק</td>
+<td style="background:#E0F7FA80">ראיד</td>
+<td style="background:#E0F7FA80">ריבק</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td class="weekend" style="background:#E0F7FA80">ראיד</td>
+<td class="weekend" style="background:#E0F7FA80">אליסה</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FBE9E7">ביקור ביניים</td>
+<td style="background:#FBE9E780">רומן</td>
+<td style="background:#FBE9E780">רומן</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td style="background:#FBE9E780">רומן</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td class="weekend" style="background:#FBE9E780">יובל</td>
+<td class="weekend" style="background:#FBE9E780">רומן</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#EDE7F6">כונן ביניים</td>
+<td style="background:#EDE7F680">אוסבלדו</td>
+<td style="background:#EDE7F680">אוסבלדו</td>
+<td style="background:#EDE7F680">אוסבלדו</td>
+<td style="background:#EDE7F680">אוסבלדו</td>
+<td style="background:#EDE7F680">ריבק</td>
+<td class="weekend" style="background:#EDE7F680">אוסבלדו</td>
+<td class="weekend" style="background:#EDE7F680">ריבק</td>
+</tr>
+</table>
+</div>
+<div class="week-block">
+<div class="week-header">שבוע 5: 29/3 - 31/3</div>
+<table>
+<tr><th class="role-col">תפקיד</th>
+<th>יום א<br>29/3</th>
+<th>יום ב<br>30/3</th>
+<th>יום ג<br>31/3</th>
+</tr>
+<tr>
+<td class="role-label" style="background:#E3F2FD">צנתורים</td>
+<td style="background:#E3F2FD80">רוזנשטיין</td>
+<td style="background:#E3F2FD80">וויינשטיין</td>
+<td style="background:#E3F2FD80">רוזנשטיין</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#F3E5F5">מערך</td>
+<td style="background:#F3E5F580">סרחיו</td>
+<td style="background:#F3E5F580">אוסבלדו</td>
+<td style="background:#F3E5F580">אורלוב</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFEBEE">ICCU</td>
+<td style="background:#FFEBEE80">שלו</td>
+<td style="background:#FFEBEE80">חיים</td>
+<td style="background:#FFEBEE80">שלו</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E8F5E9">תורן I</td>
+<td style="background:#E8F5E980">חאלד</td>
+<td style="background:#E8F5E980">ארטיום</td>
+<td style="background:#E8F5E980">שמיע</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FFF3E0">חצי תורן</td>
+<td style="background:#FFF3E080">אמיר</td>
+<td style="background:#FFF3E080">זלדץ</td>
+<td style="background:#FFF3E080">אמיר</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#E0F7FA">תורן II</td>
+<td style="background:#E0F7FA80">ראיד</td>
+<td style="background:#E0F7FA80">אליסה</td>
+<td style="background:#E0F7FA80">ראיד</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#FBE9E7">ביקור ביניים</td>
+<td style="background:#FBE9E780">ברזה</td>
+<td style="background:#FBE9E780">רומן</td>
+<td style="background:#FBE9E780">יובל</td>
+</tr>
+<tr>
+<td class="role-label" style="background:#EDE7F6">כונן ביניים</td>
+<td style="background:#EDE7F680">אורלוב</td>
+<td style="background:#EDE7F680">ריבק</td>
+<td style="background:#EDE7F680">ריבק</td>
+</tr>
+</table>
+</div>
+<div class="stats">
+<h3>סיכום משמרות לרופא</h3>
+<table>
+<tr><th>רופא</th><th>תפקידים</th>
+<th>צנתורים</th>
+<th>מערך</th>
+<th>ICCU</th>
+<th>תורן I</th>
+<th>חצי תורן</th>
+<th>תורן II</th>
+<th>ביקור ביניים</th>
+<th>כונן ביניים</th>
+<th>סה"כ</th><th>עומס (ללא כוננות)</th><th>גרף</th></tr>
+<tr><td>כפרי</td><td style="font-size:11px">צנתורים, חצי תורן</td>
+<td>7</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>1</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>8</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>רוזנשטיין</td><td style="font-size:11px">צנתורים, חצי תורן</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>1</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>9</b></td>
+<td><b>9</b></td>
+<td><div class="bar" style="width:103px;background:#4caf50"></div> 9</td>
+</tr>
+<tr><td>וויינשטיין</td><td style="font-size:11px">צנתורים</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>8</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>קלישיאן</td><td style="font-size:11px">צנתורים</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>8</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>יובל</td><td style="font-size:11px">ICCU, ביקור ביניים</td>
+<td>-</td>
+<td>-</td>
+<td>3</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>10</td>
+<td>-</td>
+<td><b>13</b></td>
+<td><b>13</b></td>
+<td><div class="bar" style="width:150px;background:#f44336"></div> 13</td>
+</tr>
+<tr><td>ברזה</td><td style="font-size:11px">ICCU, ביקור ביניים</td>
+<td>-</td>
+<td>-</td>
+<td>2</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>11</td>
+<td>-</td>
+<td><b>13</b></td>
+<td><b>13</b></td>
+<td><div class="bar" style="width:150px;background:#f44336"></div> 13</td>
+</tr>
+<tr><td>שלו</td><td style="font-size:11px">ICCU</td>
+<td>-</td>
+<td>-</td>
+<td>13</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>13</b></td>
+<td><b>13</b></td>
+<td><div class="bar" style="width:150px;background:#f44336"></div> 13</td>
+</tr>
+<tr><td>חיים</td><td style="font-size:11px">ICCU</td>
+<td>-</td>
+<td>-</td>
+<td>13</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>13</b></td>
+<td><b>13</b></td>
+<td><div class="bar" style="width:150px;background:#f44336"></div> 13</td>
+</tr>
+<tr><td>אוסבלדו</td><td style="font-size:11px">מערך, כונן ביניים</td>
+<td>-</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>10</td>
+<td><b>18</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>אורלוב</td><td style="font-size:11px">מערך, כונן ביניים</td>
+<td>-</td>
+<td>7</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>10</td>
+<td><b>17</b></td>
+<td><b>7</b></td>
+<td><div class="bar" style="width:80px;background:#4caf50"></div> 7</td>
+</tr>
+<tr><td>חילמי</td><td style="font-size:11px">מערך</td>
+<td>-</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>8</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>סרחיו</td><td style="font-size:11px">מערך</td>
+<td>-</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>8</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>ארטיום</td><td style="font-size:11px">תורן I, חצי תורן</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>8</td>
+<td>1</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>9</b></td>
+<td><b>9</b></td>
+<td><div class="bar" style="width:103px;background:#4caf50"></div> 9</td>
+</tr>
+<tr><td>שמיע</td><td style="font-size:11px">תורן I</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>7</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>7</b></td>
+<td><b>7</b></td>
+<td><div class="bar" style="width:80px;background:#4caf50"></div> 7</td>
+</tr>
+<tr><td>חאלד</td><td style="font-size:11px">תורן I</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>8</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>שבתאי</td><td style="font-size:11px">תורן I</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>8</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>8</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>רומן</td><td style="font-size:11px">תורן II, ביקור ביניים</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>3</td>
+<td>10</td>
+<td>-</td>
+<td><b>13</b></td>
+<td><b>13</b></td>
+<td><div class="bar" style="width:150px;background:#f44336"></div> 13</td>
+</tr>
+<tr><td>ריבק</td><td style="font-size:11px">תורן II, כונן ביניים</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>8</td>
+<td>-</td>
+<td>11</td>
+<td><b>19</b></td>
+<td><b>8</b></td>
+<td><div class="bar" style="width:92px;background:#4caf50"></div> 8</td>
+</tr>
+<tr><td>ראיד</td><td style="font-size:11px">תורן II</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>10</td>
+<td>-</td>
+<td>-</td>
+<td><b>10</b></td>
+<td><b>10</b></td>
+<td><div class="bar" style="width:115px;background:#4caf50"></div> 10</td>
+</tr>
+<tr><td>אליסה</td><td style="font-size:11px">תורן II</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>10</td>
+<td>-</td>
+<td>-</td>
+<td><b>10</b></td>
+<td><b>10</b></td>
+<td><div class="bar" style="width:115px;background:#4caf50"></div> 10</td>
+</tr>
+<tr><td>אמיר</td><td style="font-size:11px">חצי תורן</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>7</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>7</b></td>
+<td><b>7</b></td>
+<td><div class="bar" style="width:80px;background:#4caf50"></div> 7</td>
+</tr>
+<tr><td>הורוביץ</td><td style="font-size:11px">חצי תורן</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>7</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>7</b></td>
+<td><b>7</b></td>
+<td><div class="bar" style="width:80px;background:#4caf50"></div> 7</td>
+</tr>
+<tr><td>חוטבא</td><td style="font-size:11px">חצי תורן</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>7</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>7</b></td>
+<td><b>7</b></td>
+<td><div class="bar" style="width:80px;background:#4caf50"></div> 7</td>
+</tr>
+<tr><td>זלדץ</td><td style="font-size:11px">חצי תורן</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td>7</td>
+<td>-</td>
+<td>-</td>
+<td>-</td>
+<td><b>7</b></td>
+<td><b>7</b></td>
+<td><div class="bar" style="width:80px;background:#4caf50"></div> 7</td>
+</tr>
+</table>
+</div>
+<div class="solve-info">נפתר ב-0.4 שניות | 248 שיבוצים | 8 תפקידים | 24 רופאים</div>
+</body></html>
