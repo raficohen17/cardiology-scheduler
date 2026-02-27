@@ -1,0 +1,18 @@
+staff:
+  - id: doc_a
+    name: "דוקטור א"
+    eligible_roles: [catheterization, iccu]
+  - id: doc_b
+    name: "דוקטור ב"
+    eligible_roles: [oncall_i, ward]
+  - id: doc_c
+    name: "דוקטור ג"
+    eligible_roles: [iccu, ward]
+    max_shifts_per_week: 3
+  - id: doc_d
+    name: "דוקטור ד"
+    eligible_roles: [oncall_i, iccu]
+    max_consecutive_days: 4
+  - id: doc_e
+    name: "דוקטור ה"
+    eligible_roles: [ward, oncall_i]
